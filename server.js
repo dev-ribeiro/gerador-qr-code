@@ -20,10 +20,6 @@ app.register(fastifyStatic, {
 
 app.setNotFoundHandler((_req, reply) => {
   reply.sendFile('index.html')
-});
-
-app.get('*', (req, reply) => {
-  reply.sendFile('index.html')
 })
 
 const port = process.env.PORT ? Number(process.env.PORT) : 3000
